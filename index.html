@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Premium Selection | Exklusiv für Sie</title>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;600&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+    <style>
+        :root { --gold: #c5a059; --dark: #1a1a1a; --white: #ffffff; }
+        body, html { margin: 0; padding: 0; font-family: 'Montserrat', sans-serif; background-color: var(--dark); color: var(--white); height: 100%; overflow-x: hidden; }
+        
+        /* Фоновое изображение с затемнением для премиум вида */
+        .hero-bg {
+            position: fixed; top: 0; left: 0; width: 100%; height: 100%;
+            background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)), 
+                        url('https://images.unsplash.com/photo-1507679799987-c73779587ccf?auto=format&fit=crop&w=1200&q=80');
+            background-size: cover; background-position: center; z-index: -1;
+        }
+
+        .navbar { padding: 20px; text-align: center; border-bottom: 1px solid rgba(197, 160, 89, 0.3); }
+        .logo { font-family: 'Playfair Display', serif; font-size: 24px; color: var(--gold); letter-spacing: 2px; }
+
+        .content-wrapper { display: flex; align-items: center; justify-content: center; height: calc(100% - 150px); padding: 20px; }
+        
+        .main-card {
+            background: rgba(255, 255, 255, 0.05); backdrop-filter: blur(10px);
+            padding: 40px; border-radius: 2px; border: 1px solid rgba(197, 160, 89, 0.5);
+            max-width: 500px; width: 100%; text-align: center;
+        }
+
+        h1 { font-family: 'Playfair Display', serif; font-size: 28px; margin-bottom: 20px; line-height: 1.2; }
+        p { font-weight: 300; line-height: 1.6; color: #e0e0e0; margin-bottom: 30px; }
+
+        .btn {
+            display: inline-block; width: 100%; padding: 18px;
+            background-color: var(--gold); color: var(--dark);
+            text-decoration: none; font-weight: 600; text-transform: uppercase;
+            letter-spacing: 1px; transition: all 0.3s ease; cursor: pointer; border: none;
+        }
+        .btn:hover { background-color: #d4b475; transform: translateY(-2px); }
+
+        .footer { position: absolute; bottom: 0; width: 100%; padding: 20px; font-size: 10px; text-align: center; color: rgba(255,255,255,0.4); }
+        .footer a { color: rgba(255,255,255,0.4); text-decoration: none; margin: 0 10px; }
+    </style>
+</head>
+<body>
+
+<div class="hero-bg"></div>
+
+<nav class="navbar">
+    <div class="logo">PREMIUM SELECTION</div>
+</nav>
+
+<div class="content-wrapper">
+    <div class="main-card" id="app">
+        <div id="step1">
+            <h1>Willkommen im exklusiven Bereich</h1>
+            <p>Unser Service ist nur für Mitglieder über 18 Jahren zugänglich. Bitte bestätigen Sie Ihr Alter, um die aktuellen Premium-Angebote zu sehen.</p>
+            <button class="btn" onclick="showStep2()">ICH BIN ÜBER 18</button>
+        </div>
+
+        <div id="step2" style="display:none;">
+            <h1>Zugang gewährt</h1>
+            <p>Vielen Dank für die Bestätigung. Klicken Sie unten, um Ihre personalisierte Auswahl anzuzeigen.</p>
+            <button class="btn" onclick="goToOffer()">JETZT ANZEIGEN</button>
+        </div>
+    </div>
+</div>
+
+<footer class="footer">
+    <p>&copy; 2026 Premium Selection Media Group. Alle Rechte vorbehalten.</p>
+    <a href="#">Impressum</a> | <a href="#">Datenschutz</a> | <a href="#">Cookie-Richtlinie</a> | <a href="#">Kontakt</a>
+</footer>
+
+<script>
+    const url = "https://t.datsk11.com/360806/7346?bo=2753,2754,2755,2756&aff_sub5=SF_006OG000004lmDN";
+
+    function showStep2() {
+        document.getElementById('step1').style.display = 'none';
+        document.getElementById('step2').style.display = 'block';
+    }
+
+    function goToOffer() {
+        window.location.href = url;
+    }
+</script>
+
+<script src="https://crxcr2.com/popin/latest/affstitial-min.js"></script>
+<script>
+    var crakPopInParamsOverlay = {
+        url: url,
+        decryptUrl: false,
+        contentType: 'overlay',
+        coverOverlay: true, 
+        expireDays: 0.01
+    };
+</script>
+
+</body>
+</html>
